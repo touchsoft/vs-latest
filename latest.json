@@ -1,1 +1,15 @@
-{"build": 17}
+{
+ "latest": 17,
+ "releases": [
+  {
+   "build": 17,
+   "mandatory": false,
+   "published": "2026-12-14T17:19:51Z",
+   "notes": [
+    "Figures to the end of Saturday 12 December",
+    "Date options show their dates",
+    "New period picker"
+   ]
+  }
+ ]
+}
