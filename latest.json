@@ -1,6 +1,15 @@
 {
- "latest": 17,
+ "latest": 18,
  "releases": [
+  {
+   "build": 18,
+   "mandatory": false,
+   "published": "2026-12-14T17:33:47Z",
+   "notes": [
+    "Figures to the end of Saturday 12 December",
+    "Tells you when a new version is ready, and what is new in it"
+   ]
+  },
   {
    "build": 17,
    "mandatory": false,
