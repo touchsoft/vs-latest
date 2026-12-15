@@ -1,6 +1,17 @@
 {
- "latest": 21,
+ "latest": 22,
  "releases": [
+  {
+   "build": 22,
+   "mandatory": false,
+   "published": "2026-12-15T20:25:17Z",
+   "notes": [
+    "Figures to the end of Monday 14 December",
+    "Queries: clearer in dark mode, charts you can touch, compared with everyone",
+    "Age and gender pyramid on Queries and Patient profile",
+    "Saved queries show the change on the period before; touch and hold to duplicate"
+   ]
+  },
   {
    "build": 21,
    "mandatory": false,
