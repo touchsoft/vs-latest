@@ -1,6 +1,18 @@
 {
- "latest": 22,
+ "latest": 23,
  "releases": [
+  {
+   "build": 23,
+   "mandatory": false,
+   "published": "2026-12-16T09:56:38Z",
+   "notes": [
+    "Figures to the end of Monday 14 December",
+    "Made for iPhone Duo, closed, open and half folded",
+    "Home cards have their margins back",
+    "USC is the same blue in every chart and button",
+    "Tapping the folded filters opens them again"
+   ]
+  },
   {
    "build": 22,
    "mandatory": false,
