@@ -1,6 +1,15 @@
 {
- "latest": 23,
+ "latest": 24,
  "releases": [
+  {
+   "build": 24,
+   "mandatory": true,
+   "published": "2026-12-17T17:59:15Z",
+   "notes": [
+    "Figures to the end of Wednesday 16 December",
+    "The Time of day chart draws correctly again"
+   ]
+  },
   {
    "build": 23,
    "mandatory": false,
