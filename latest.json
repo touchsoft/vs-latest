@@ -1,6 +1,16 @@
 {
- "latest": 24,
+ "latest": 25,
  "releases": [
+  {
+   "build": 25,
+   "mandatory": false,
+   "published": "2026-12-18T00:14:44Z",
+   "notes": [
+    "Figures to the end of Wednesday 16 December",
+    "Charts grow in as you scroll to them",
+    "Charts grow again when you change a filter or come back to a screen"
+   ]
+  },
   {
    "build": 24,
    "mandatory": true,
